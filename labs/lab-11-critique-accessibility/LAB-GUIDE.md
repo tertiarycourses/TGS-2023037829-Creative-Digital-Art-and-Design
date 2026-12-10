@@ -1,104 +1,114 @@
-# Lab 11: Critique and Accessibility Sprint
+# Lab 11 · Critique and Accessibility Sprint
 
-**Level:** Advanced
-**Suggested time:** 75 minutes
-**Platform:** Complete the core brief in either Procreate or Sketchbook Studio; use the comparison notes to transfer the workflow.
-**Alignment:** K4 · K6 · K7 · K8 · A1 · A4 · LO3
+> A beautiful poster that guests ignore. Find out why, with evidence, before you fix it.
+
+**Day 3** · **90 minutes** · **Advanced** · **Alignment:** K4 · K6 · K7 · K8 · A1 · A4 · LO3  
+**App:** Sketchbook Studio (free) on iPad or Android: [App Store](https://apps.apple.com/us/app/sketchbook-studio/id6782660312) · [Google Play](https://play.google.com/store/apps/details?id=com.tertiaryinfotech.sketchbookstudioapp)  
+**Interactive version with progress tracking:** https://tertiarycourses.github.io/TGS-2023037829-Creative-Digital-Art-and-Design/#lab-11
 
 ## Scenario
 
-A boutique hotel has a beautiful handwashing poster, but guests miss key instructions and report visual overload.
+A boutique hotel has a handsome handwashing poster, but guests miss the steps and say it feels busy. Review the draft in reference/lab11-draft-poster.png: annotate at least five issues, test it, and plan a calmer, clearer revision.
 
-**Your role:** Design reviewer
-**Required deliverable:** An evidence-based critique, annotated revision plan and improved draft.
+## You will deliver
 
-## Learning goal
+- The draft with an annotation layer: five or more observations and their effect on guests
+- Greyscale, thumbnail and five-second test results
+- Two revision thumbnails and the one you choose, with the trade-off named
 
-Apply **Observe–interpret–connect–propose · hierarchy · contrast · colour independence · sensory load** to a real design decision and produce evidence that meets explicit acceptance criteria.
+## Design lens
 
-## Before you begin
+**A1 and A4 · Review for function and sensory load.** Observe, interpret, connect, propose. Every comment links what you see to what it does to the guest, and every fix can be tested in greyscale, at thumbnail size and in five seconds.
 
-- Use an iPad that supports your chosen app and a compatible stylus where available.
-- Save an editable, layered master before exporting a flattened image.
-- Use only owned, licensed or clearly permitted reference images and record their sources.
-- Create a folder named `Lab-11-<YourName>` for working files and evidence.
+## Reference pictures
 
-## Part A — Plan and construct
+In the `reference/` folder of this lab:
 
-1. Open the supplied or facilitator-provided luxury-hotel handwashing poster draft.
-2. Restate its users, task, context, luxury association and non-negotiable instruction sequence.
-3. Record at least five neutral observations before giving any judgement.
-4. For each observation, interpret the user impact and connect it to function, hierarchy, emotion or human factors.
-5. Prioritise the top three issues by severity and evidence, not personal taste.
-6. Create an annotated revision plan and implement one hierarchy change, one accessibility change and one sensory-load change.
-7. Run greyscale, thumbnail and five-second comprehension checks; export before/after evidence.
+![The draft guests ignore. Its faults are deliberate: find at least five.](reference/lab11-draft-poster.png)
 
-## Part B — Procreate pathway
+## Palette
 
-1. Import the draft or open a duplicate so the original remains unchanged.
-2. Create an `Annotations` layer and mark focal path, contrast problems, tangencies and clutter.
-3. Use Selection and Transform to test hierarchy changes before repainting.
-4. Use Alpha Lock/clipping layers to test colour and contrast revisions non-destructively.
-5. Use a temporary greyscale check and reduce the canvas to thumbnail size.
-6. Create a `Revision Notes` text layer or keep notes in the lab document; do not rasterise until approved.
-7. Export side-by-side before/after evidence and the revised layered file.
+| Swatch | Hex (iPad: Color → Value → Hex) | Hue · Saturation · Brightness (Android sliders) |
+|---|---|---|
+| Ivory · dominant | #F7F3EC | 38 · 4 · 97 |
+| Stone · supporting | #D8CFC0 | 38 · 11 · 85 |
+| Deep teal · text and icons | #2F4B4A | 178 · 37 · 29 |
+| Brushed gold · accent | #B08D57 | 36 · 51 · 69 |
+| Sage · supporting | #8FA9A3 | 166 · 15 · 66 |
+| Charcoal · neutral | #3A3A3A | 0 · 0 · 23 |
 
-## Part C — Sketchbook Studio pathway
+## Your screen
 
-1. Import the draft as a reference overlay or open a duplicate layered file.
-2. Create an annotation layer and mark evidence without changing the original.
-3. Use duplicate/reorder/hide controls to compare revision variants.
-4. Use Mono to test colour-independent meaning; use reduced zoom for thumbnail comprehension.
-5. Change hierarchy through scale, position, contrast and quiet space before adding effects.
-6. Use filters only on duplicated layers and keep the evidence trail.
-7. Export before, annotation and after images plus the critique record.
+Find these panels in the app before you start:
 
-## Evidence and acceptance checklist
+![The iPad canvas: tools across the top, panels on the right.](screens/ipad-editor.jpg)
 
-- [ ] At least five observations are evidence-based
-- [ ] Every proposed change maps to function or sensory appeal
-- [ ] Meaning survives greyscale and thumbnail checks
-- [ ] Revision keeps a credible luxury association
-- [ ] Layered working file is saved and opens correctly.
-- [ ] Final export uses a clear filename and matches the intended dimensions.
-- [ ] At least one in-progress screenshot shows the technique in use.
-- [ ] Reference sources and design decisions are recorded.
+## Steps
 
-## Peer review questions
+### Step 1. Restate the brief
 
-1. Which attractive element harms function?
-2. What evidence separates overload from preference?
-3. How does the revision create a positive hotel association?
+Write at the top of a notes page: audience (hotel guests, some with low vision, some in a hurry), task (wash hands in six steps, in order), context (a calm, refined washroom) and the luxury feeling the hotel wants to keep.
 
-## Debrief
+### Step 2. Annotate the draft
 
-Use the **Observe → Interpret → Connect → Propose** pattern:
+Bring the draft poster in and add an annotation layer on top. Circle and number at least five issues: hierarchy, contrast, clutter, colour, imagery, alignment, tangents. Write what you see, not what you like.
 
-1. **Observe:** State what is visible without praise or blame.
-2. **Interpret:** Explain the likely effect on attention, meaning, emotion or use.
-3. **Connect:** Link the effect to the brief, a design principle or the acceptance criteria.
-4. **Propose:** Name one specific change and how you will check whether it works.
+- **iPad:** Actions → Insert a Photo → the draft. New layer “Annotations” above it; Add Text or handwrite the notes.
+- **Android:** Open the draft in split screen and redraw its layout as a quick thumbnail, then annotate on a layer above, or annotate a screenshot of the draft.
 
-Record one decision you will keep, one change you will test, and one technique you can transfer to the other app.
+### Step 3. Interpret and connect
 
-## Troubleshooting
+For each issue write one line: the likely effect on the guest, and which part of the brief it breaks (function or the luxury feeling).
 
-- **The line feels wobbly:** Zoom out, slow the decision rather than the stroke, use shoulder movement, and increase stabilisation only enough to preserve intent.
-- **Colour leaks during fill:** Close the contour, inspect gaps at 100%, or place colour on a separate layer and clean with the precise eraser.
-- **The file becomes hard to edit:** Name or document layer roles, hide unused experiments, group related stages and duplicate before merging or filtering.
-- **The image looks muddy:** Check value grouping, lower overlay opacity, remove competing texture and restore one clear focal contrast.
-- **Perspective feels wrong:** Return to horizon and vanishing logic; correct the large box before windows, props or decoration.
+### Step 4. Run the three tests
 
-## Submission package
+Greyscale: does the step order still read without colour? Thumbnail: zoom out until the poster is stamp-sized and name the first three things you see. Five-second: show a classmate for five seconds and ask them to repeat the steps.
 
-Submit `Lab-11-<YourName>/` containing:
+- **iPad:** Duplicate the draft layer → Actions → Guides & Effects → Filter Effect → Mono; pinch out for the thumbnail.
+- **Android:** Duplicate the layer → Actions (…) → Filter Effect → Mono; pinch out for the thumbnail.
 
-- layered working file (or the app's saved layered sketch);
-- final PNG/JPEG/PDF as required by the brief;
-- progress evidence/contact sheet;
-- short design rationale answering the peer-review questions; and
-- reference/provenance list.
+### Step 5. Two revision thumbnails
+
+Draw two small portrait thumbnails that fix the worst issue in different ways (for example: big numbered steps with quiet imagery, or one strong illustration with a step strip). Keep all six steps in order in both.
+
+### Step 6. Choose and name the trade-off
+
+Pick one thumbnail. Write what you gave up and what you protected: “We gave up the full-bleed photo to make the steps readable from the basin.” This becomes the plan for Lab 12.
+
+## Check your work
+
+- [ ] Five or more evidence-based observations
+- [ ] Each linked to function or the luxury feeling
+- [ ] Greyscale, thumbnail and five-second results recorded
+- [ ] Two thumbnails keep all six steps in order
+- [ ] Trade-off named
+
+## Peer review
+
+1. Which attractive element harms function most?
+2. What separates overload from simple preference?
+3. How will the revision still feel like a luxury hotel?
+
+## If something goes wrong
+
+- **My notes are all opinions:** Rewrite each as: I see… so the guest will… which breaks…
+- **Classmate gets the steps right anyway:** Time them, and try the thumbnail test at arm's length.
+- **The thumbnails look the same:** Change the hierarchy, not the decoration: what is biggest?
+
+## On Android: what to do instead
+
+Android v1.8 has most iPad tools. Where one is missing, use this:
+
+- **Alpha Lock:** Add a layer above, turn on Clipping Mask, and paint there.
+- **Eyedropper:** Match the colour by eye, or set the Hue, Saturation and Brightness values given in the lab.
+- **Colour Drop:** Use the Fill tool: tap Fill, then tap inside the closed shape.
+- **Shape Snap and Ruler:** Use Shapes: Circle, Line or Rectangle. Turn on Fill shape for solid shapes.
+- **Perspective guides:** Mark the vanishing points with dots, then draw every receding edge with Shapes → Line.
+- **Bloom:** Duplicate the layer, add Gaussian Blur, then set the copy's blend mode to Add or Screen.
+- **Insert a photo / reference:** Open the reference photo in split screen (or on a second device) beside the app.
+- **Text layers:** Write labels by hand with Monoline at a small size.
+- **Share / export:** Take a device screenshot of the finished sketch as your evidence.
 
 ---
 
-Course: Creative Digital Art and Design · TGS-2023037829 · v8.0
+Creative Digital Art and Design · TGS-2023037829 · v9.0 · © Tertiary Infotech Academy Pte Ltd

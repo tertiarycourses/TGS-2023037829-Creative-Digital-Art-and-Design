@@ -1,0 +1,255 @@
+[
+ {
+  "slug": "lab02-calm-hills",
+  "file": "lab02-calm-hills.jpg",
+  "title": "Calmness (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Calmness_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Utsav Shah utsav911",
+  "labs": [
+   2
+  ],
+  "caption": "Soft hills at dawn: import it and try every adjustment on it.",
+  "w": 1600,
+  "h": 1063
+ },
+ {
+  "slug": "lab03-fruit-market",
+  "file": "lab03-fruit-market.jpg",
+  "title": "Fruit Market (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Fruit_Market_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Redd Angelo reddangelo16",
+  "labs": [
+   3
+  ],
+  "caption": "A market stall full of colour: sample a five-swatch palette from it.",
+  "w": 1600,
+  "h": 900
+ },
+ {
+  "slug": "lab05-blue-cup",
+  "file": "lab05-blue-cup.jpg",
+  "title": "Blue coffee cup (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_coffee_cup_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "rawpixel.com rawpixel",
+  "labs": [
+   5
+  ],
+  "caption": "A cup is a cylinder plus a handle: draw it after the forms exercise.",
+  "w": 1600,
+  "h": 1068
+ },
+ {
+  "slug": "lab05-orange",
+  "file": "lab05-orange.jpg",
+  "title": "Orange Fruit (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_Fruit_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Keilidh Ewan keilidhewan",
+  "labs": [
+   5
+  ],
+  "caption": "Oranges are spheres: find the highlight, core shadow and cast shadow.",
+  "w": 1600,
+  "h": 1128
+ },
+ {
+  "slug": "lab06-golden-sun",
+  "file": "lab06-golden-sun.jpg",
+  "title": "Golden sunset (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_sunset_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Ales Krivec aleskrivec",
+  "labs": [
+   6
+  ],
+  "caption": "A low sun in haze: see how the glow spreads into the sky around it.",
+  "w": 1600,
+  "h": 928
+ },
+ {
+  "slug": "lab06-layered-peaks",
+  "file": "lab06-layered-peaks.jpg",
+  "title": "Amazing sunset (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Alexandre Godreau alexandre_godreau",
+  "labs": [
+   6
+  ],
+  "caption": "Peaks fade from dark to pale: each band of mountains is one layer.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab07-amasya",
+  "file": "lab07-amasya.jpg",
+  "title": "Amasya (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Amasya_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Emre Gencer reo",
+  "labs": [
+   7
+  ],
+  "caption": "Alternative: riverside houses under a cliff, for fast finishers.",
+  "w": 1600,
+  "h": 900
+ },
+ {
+  "slug": "lab07-aqueduct",
+  "file": "lab07-aqueduct.jpg",
+  "title": "Aqueduct on a river (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Aqueduct_on_a_river_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Torsten Muller neptunian",
+  "labs": [
+   7
+  ],
+  "caption": "Main reference: arches, river and trees give clear fore-, mid- and background.",
+  "w": 1600,
+  "h": 1199
+ },
+ {
+  "slug": "lab08-daisies",
+  "file": "lab08-daisies.jpg",
+  "title": "Daisies in macro (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Daisies_in_macro_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "RYAN VU ryanvu",
+  "labs": [
+   8
+  ],
+  "caption": "Daisy petals radiate from a centre: draw one flower, then duplicate it.",
+  "w": 1600,
+  "h": 1060
+ },
+ {
+  "slug": "lab08-flowers",
+  "file": "lab08-flowers.jpg",
+  "title": "Flowers (Unsplash 4kX1uoAAohY)",
+  "page": "https://commons.wikimedia.org/wiki/File:Flowers_(Unsplash_4kX1uoAAohY).jpg",
+  "license": "CC0",
+  "artist": "Marivi Pazos marivi",
+  "labs": [
+   8
+  ],
+  "caption": "Five round petals and a yellow centre: the shape of your flower layer.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab08-maple-leaf",
+  "file": "lab08-maple-leaf.jpg",
+  "title": "Droplets on a maple leaf (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Droplets_on_a_maple_leaf_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Sander Smeekes sandersmeekes",
+  "labs": [
+   8
+  ],
+  "caption": "Leaf veins branch from a central rib: the clipping-mask exercise.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab09-double-bedroom",
+  "file": "lab09-double-bedroom.jpg",
+  "title": "Double bedroom in the Zengin Cafe",
+  "page": "https://commons.wikimedia.org/wiki/File:Double_bedroom_in_the_Zengin_Cafe.jpg",
+  "license": "CC0",
+  "artist": "Moran Tsai",
+  "labs": [
+   9
+  ],
+  "caption": "Extra room for practice: box out the bed, side tables and lamps.",
+  "w": 1600,
+  "h": 1060
+ },
+ {
+  "slug": "lab09-one-point-room",
+  "file": "lab09-one-point-room.jpg",
+  "title": "Twin room in a German youth hostel with single beds and wardrobe A",
+  "page": "https://commons.wikimedia.org/wiki/File:Twin_room_in_a_German_youth_hostel_with_single_beds_and_wardrobe_A.jpg",
+  "license": "CC0",
+  "artist": "Profpcde",
+  "labs": [
+   9
+  ],
+  "caption": "One-point room: the back wall faces you and every bed edge runs to one point.",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "slug": "lab09-two-point-room",
+  "file": "lab09-two-point-room.jpg",
+  "title": "Hotel bedroom windows (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Markus Spiske markusspiske",
+  "labs": [
+   9
+  ],
+  "caption": "Two-point view: the room is seen from a corner, so lines run to two points.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab10-misty-hills",
+  "file": "lab10-misty-hills.jpg",
+  "title": "Sunset Silence Over Agumbe Hills",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_Silence_Over_Agumbe_Hills.jpg",
+  "license": "CC0",
+  "artist": "Pradyumnakp",
+  "labs": [
+   10
+  ],
+  "caption": "Misty hills lighten with distance: the layering you will paint.",
+  "w": 1600,
+  "h": 1205
+ },
+ {
+  "slug": "lab10-moon",
+  "file": "lab10-moon.jpg",
+  "title": "Black and white moon (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_moon_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Abby Castrillo abbycastrillo",
+  "labs": [
+   10
+  ],
+  "caption": "Moon surface detail for the texture brush.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab10-moon-village",
+  "file": "lab10-moon-village.jpg",
+  "title": "Full Moon Village Landcape (Unsplash)",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_Moon_Village_Landcape_(Unsplash).jpg",
+  "license": "CC0",
+  "artist": "Fré Sonneveld fresonneveld",
+  "labs": [
+   10
+  ],
+  "caption": "A full moon over dark hills: note the glow and the silhouette.",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "slug": "lab11-draft-poster",
+  "file": "lab11-draft-poster.png",
+  "title": "Draft handwashing poster (fictional Orchid Crest hotel)",
+  "page": "",
+  "license": "Original course asset",
+  "artist": "Tertiary Infotech Academy (drawn by courseware/build/make_draft_poster.py)",
+  "labs": [
+   11,
+   12
+  ],
+  "caption": "The draft guests ignore. Its faults are deliberate: find at least five.",
+  "w": 1240,
+  "h": 1754
+ }
+]

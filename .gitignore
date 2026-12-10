@@ -3,10 +3,28 @@
 courseware/.env
 .claude/
 assessment/
-reference/
+/reference/
+courseware/reference/
 course_application/
 qa/
 courseware/build/
-courseware/archive/
+archive/
+pushed_links.json
+* [2-9].*
+* [2-9]
 *.tmp
 ~$*
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+courseware/**/FG_*
+courseware/**/FG-*
+courseware/**/Assessment_Plan_*
+courseware/**/AP-*
+.playwright-mcp/
+
+# Generated Sketchbook Studio lab projects (courseware/build/make_sketchbook_projects.py)
+courseware/sketchbook-projects/
+
+# Course summary (local only)
+/CLAUDE.md
